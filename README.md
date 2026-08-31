@@ -1,10 +1,12 @@
+
+
 # docker-react
 Docker image for React
 
 ## How to use this image
 
 ```
-# The first image is for compiling the client files, the second is for serving.
+# The first stage is for compiling the client files, the second is for serving.
 
 # BUILD IMAGE
 FROM node:14-alpine as build-stage
